@@ -1,4 +1,4 @@
-package org.example.managementstorage.common;
+package org.example.managementstorage.global;
 
 import jakarta.persistence.*;
 import lombok.Getter;
