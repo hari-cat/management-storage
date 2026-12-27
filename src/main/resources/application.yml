@@ -1,0 +1,40 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=MySQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  data:
+    web:
+      pageable:
+        one-indexed-parameters: true
+
+  ### H2 ###
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+
+### JPA
+  jpa:
+    hibernate:
+      ddl-auto: create
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+        default_batch_fetch_size: 100
+    defer-datasource-initialization: true
+
+
+### LOG
+logging:
+  level:
+    root: info
+    org.example.managementstorage: debug
+    org.hibernate.sql: debug
