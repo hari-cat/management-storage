@@ -2,7 +2,7 @@ package org.example.managementstorage.food;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.example.managementstorage.dto.SliceResponse;
+import org.example.managementstorage.global.dto.SliceResponse;
 import org.example.managementstorage.food.dto.FoodResponse;
 import org.example.managementstorage.global.BusinessException;
 import org.example.managementstorage.global.ErrorCode;

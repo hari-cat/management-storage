@@ -1,7 +1,5 @@
-package org.example.managementstorage.dto;
+package org.example.managementstorage.global.dto;
 
-import org.example.managementstorage.food.Food;
-import org.example.managementstorage.food.dto.FoodResponse;
 import org.springframework.data.domain.Slice;
 
 import java.util.List;

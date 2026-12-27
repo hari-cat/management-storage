@@ -2,8 +2,8 @@ package org.example.managementstorage.food;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.example.managementstorage.dto.SliceResponse;
 import org.example.managementstorage.food.dto.FoodResponse;
+import org.example.managementstorage.global.dto.SliceResponse;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.data.web.PageableDefault;
