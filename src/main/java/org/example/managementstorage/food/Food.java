@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import org.example.managementstorage.common.SoftDeleteEntity;
+import org.example.managementstorage.global.SoftDeleteEntity;
 import org.example.managementstorage.storage.Storage;
 
 import java.time.LocalDateTime;
