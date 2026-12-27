@@ -2,7 +2,7 @@ package org.example.managementstorage.food;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.example.managementstorage.dto.SliceResponse;
+import org.example.managementstorage.global.dto.SliceResponse;
 import org.example.managementstorage.food.dto.FoodResponse;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
@@ -28,6 +28,5 @@ public class FoodController {
         log.info("page ={}, size ={}", page, size);
         return productService.getProducts(pageable);
     }
-
 
 }
