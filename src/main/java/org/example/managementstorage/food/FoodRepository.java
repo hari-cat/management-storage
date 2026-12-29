@@ -9,5 +9,5 @@ import java.util.Optional;
 
 public interface FoodRepository extends JpaRepository<Food, Long> {
     Slice<Food> findByStorageAndDeletedAtIsNull(Storage storage, Pageable pageable);
-    Optional<Food> findByIdAndDeletedAtIsNull(Long id);
+    Optional<Food> findByIdAndStorageIdAndDeletedAtIsNull(Long id, Long storageId);
 }
