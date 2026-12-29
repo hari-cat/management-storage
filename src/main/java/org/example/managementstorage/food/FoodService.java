@@ -2,10 +2,10 @@ package org.example.managementstorage.food;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.example.managementstorage.global.dto.SliceResponse;
 import org.example.managementstorage.food.dto.FoodResponse;
 import org.example.managementstorage.global.BusinessException;
 import org.example.managementstorage.global.ErrorCode;
+import org.example.managementstorage.global.dto.SliceResponse;
 import org.example.managementstorage.storage.Storage;
 import org.example.managementstorage.storage.StorageRepository;
 import org.springframework.data.domain.Pageable;
@@ -30,8 +30,7 @@ public class FoodService {
 
     @Transactional(readOnly = true)
     public FoodResponse getProduct(Long id) {
-        // TODO 로그인한 본인의 냉장고인지 확인하는 로직 공통으로 추출할 것
-        Food food = foodRepository.findByIdAndDeletedAtIsNull(id).orElseThrow(() -> new BusinessException(ErrorCode.FOOD_NOT_FOUND));
+        Food food = foodRepository.findByIdAndStorageIdAndDeletedAtIsNull(id, 1L).orElseThrow(() -> new BusinessException(ErrorCode.FOOD_NOT_FOUND));
         return FoodResponse.from(food);
     }
 }
